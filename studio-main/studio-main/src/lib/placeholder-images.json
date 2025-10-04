@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "user1",
+      "description": "Avatar for admin user",
+      "imageUrl": "https://images.unsplash.com/photo-1590650213165-c1fef80648c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwcm9mZXNzaW9uYWwlMjBwZXJzb258ZW58MHx8fHwxNzU5NTA1NTE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional person"
+    },
+    {
+      "id": "user2",
+      "description": "Avatar for manager user",
+      "imageUrl": "https://images.unsplash.com/photo-1679508056791-5075b7f7b7a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYW5hZ2VyJTIwb2ZmaWNlfGVufDB8fHx8MTc1OTU2MTI0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "manager office"
+    },
+    {
+      "id": "user3",
+      "description": "Avatar for employee user",
+      "imageUrl": "https://images.unsplash.com/photo-1681569685378-4ca075d22f1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxlbXBsb3llZSUyMHdvcmtpbmd8ZW58MHx8fHwxNzU5NTYxMjQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "employee working"
+    },
+    {
+      "id": "user4",
+      "description": "Avatar for another employee user",
+      "imageUrl": "https://images.unsplash.com/photo-1667984436035-bb91b6109ba5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkZXZlbG9wZXIlMjBjb2RlfGVufDB8fHx8MTc1OTUzOTkxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "developer code"
+    }
+  ]
+}

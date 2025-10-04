@@ -1,0 +1,142 @@
+{
+  "entities": {
+    "Company": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Company",
+      "type": "object",
+      "description": "Represents a company using the expense management system.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the company."
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the company."
+        },
+        "country": {
+          "type": "string",
+          "description": "Country in which the company operates."
+        },
+        "currency": {
+          "type": "string",
+          "description": "Default currency for the company (e.g., USD, EUR)."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "country",
+        "currency"
+      ]
+    },
+    "User": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "User",
+      "type": "object",
+      "description": "Represents a user of the expense management system.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the user."
+        },
+        "companyId": {
+          "type": "string",
+          "description": "Reference to Company. (Relationship: Company 1:N User)"
+        },
+        "firstName": {
+          "type": "string",
+          "description": "First name of the user."
+        },
+        "lastName": {
+          "type": "string",
+          "description": "Last name of the user."
+        },
+        "email": {
+          "type": "string",
+          "description": "Email address of the user.",
+          "format": "email"
+        },
+        "role": {
+          "type": "string",
+          "description": "Role of the user (e.g., Admin, Manager, Employee)."
+        },
+        "managerId": {
+          "type": "string",
+          "description": "Reference to User representing the Manager. (Relationship: User (Employee) 1:N User (Manager))"
+        }
+      },
+      "required": [
+        "id",
+        "companyId",
+        "firstName",
+        "lastName",
+        "email",
+        "role"
+      ]
+    },
+    "Expense": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Expense",
+      "type": "object",
+      "description": "Represents an expense submitted by an employee.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the expense."
+        },
+        "userId": {
+          "type": "string",
+          "description": "Reference to User. (Relationship: User 1:N Expense)"
+        },
+        "amount": {
+          "type": "number",
+          "description": "Amount of the expense."
+        },
+        "currency": {
+          "type": "string",
+          "description": "Currency of the expense."
+        },
+        "category": {
+          "type": "string",
+          "description": "Category of the expense (e.g., Travel, Food, Accommodation)."
+        },
+        "description": {
+          "type": "string",
+          "description": "Description of the expense."
+        },
+        "date": {
+          "type": "string",
+          "description": "Date of the expense.",
+          "format": "date-time"
+        },
+        "status": {
+          "type": "string",
+          "description": "Approval status of the expense (e.g., Pending, Approved, Rejected)."
+        },
+        "receiptImageUrl": {
+          "type": "string",
+          "description": "URL of the receipt image.",
+          "format": "uri"
+        }
+      },
+      "required": [
+        "id",
+        "userId",
+        "amount",
+        "currency",
+        "category",
+        "description",
+        "date",
+        "status"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password",
+      "anonymous"
+    ]
+  },
+  "firestore": {}
+}
